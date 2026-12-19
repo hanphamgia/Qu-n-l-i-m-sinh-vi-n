@@ -101,5 +101,5 @@ plt.tight_layout()
 st.pyplot(fig)
 
 st.write("---")
-st.write("Người thực hiện: THAY_HO_TEN_CUA_BAN")
-st.write("MSSV: THAY_MSSV_CUA_BAN")
+st.write("Người thực hiện: Phạm Gia Hân")
+st.write("MSSV: 051308008485")
